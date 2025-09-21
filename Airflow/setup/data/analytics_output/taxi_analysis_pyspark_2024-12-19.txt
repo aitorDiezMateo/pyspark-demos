@@ -1,0 +1,34 @@
+NYC Taxi Analysis Report (PySpark) for 2024-12-19
+==================================================
+
+Total trips: 144181
+Total distance traveled: 827478.52 miles
+Average trip duration: 18.65 minutes
+Total revenue: $4025275.70
+Average revenue per trip: $27.92
+
+Trips per hour:
+  0:00 - 3324 trips
+  1:00 - 1471 trips
+  10:00 - 6198 trips
+  11:00 - 6518 trips
+  12:00 - 7052 trips
+  13:00 - 7231 trips
+  14:00 - 8109 trips
+  15:00 - 8902 trips
+  16:00 - 9026 trips
+  17:00 - 10313 trips
+  18:00 - 11017 trips
+  19:00 - 9303 trips
+  2:00 - 767 trips
+  20:00 - 8296 trips
+  21:00 - 9327 trips
+  22:00 - 8987 trips
+  23:00 - 7355 trips
+  3:00 - 515 trips
+  4:00 - 659 trips
+  5:00 - 974 trips
+  6:00 - 2242 trips
+  7:00 - 4662 trips
+  8:00 - 5923 trips
+  9:00 - 6010 trips
